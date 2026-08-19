@@ -1,0 +1,37 @@
+Exception:
+      An exception is an unexpected event that occurs during the execution of a program and interrupts the normal flow of the program.
+Exception Handling:
+      Exception handling is a mechanism used to handle exceptions and continue the normal execution of the program.
+
+Java provides:
+try
+catch
+finally
+throw
+throws
+
+Program:
+public class Exception {
+
+    public static void main(String[] args) {
+
+        try {
+            int a = 10;
+            int b = 0;
+
+            int result = a / b;
+
+            System.out.println(result);
+        }
+        catch (ArithmeticException e) {
+            System.out.println("Cannot divide by zero");
+        }
+
+        System.out.println("Program continues");
+    }
+}
+Output:
+Cannot divide by zero
+Program continues
+
+    
